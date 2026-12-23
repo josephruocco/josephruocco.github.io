@@ -33,12 +33,12 @@
 # Send /squeakmap to the SqueakMap site. Same pattern as /antidoom above.
 [[redirects]]
   from = "/squeakmap/*"
-  to = "https://squeakmap.netlify.app/:splat"
+  to = "https://squeakmap.josephruocco.net/:splat"
   status = 301
   force = true
 
 [[redirects]]
   from = "/squeakmap"
-  to = "https://squeakmap.netlify.app/"
+  to = "https://squeakmap.josephruocco.net/"
   status = 301
   force = true
