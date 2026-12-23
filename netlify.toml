@@ -29,3 +29,16 @@
   to = "https://summa.josephruocco.net/"
   status = 301
   force = true
+
+# Send /squeakmap to the SqueakMap site. Same pattern as /antidoom above.
+[[redirects]]
+  from = "/squeakmap/*"
+  to = "https://squeakmap.netlify.app/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/squeakmap"
+  to = "https://squeakmap.netlify.app/"
+  status = 301
+  force = true
